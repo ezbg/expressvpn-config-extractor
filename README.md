@@ -29,6 +29,10 @@ Import a file into OpenVPN, then enter your **manual configuration** username an
 * ExpressVPN does not offer every location for manual setups. The full list needs its app.
 * The server list comes from a community project, so a server can be out of date. Empty `configs` and run the script again to refresh.
 
+## Other VPNs
+
+Same tool for [CyberGhost](https://github.com/ezbg/cyberghost-config-extractor) and [Surfshark](https://github.com/ezbg/surfshark-config-extractor).
+
 ## Tests
 
 `python -m unittest`
